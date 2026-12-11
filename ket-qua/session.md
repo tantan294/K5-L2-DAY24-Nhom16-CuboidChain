@@ -27,7 +27,7 @@ Dùng mã vai trong mọi tệp (lịch, nhật ký, báo cáo).
 | L2 | s01f06 s01f07 s01f08 s01f09 s01f10 s01f11 | TV2 | TV3 | TV4 | 38 |
 | L3 | s01f12 s01f13 s01f14 s01f15 s01f16 s01f17 | TV3 | TV4 | TV5 | 32 |
 | L4 | s01f18 s01f19 s01f20 s01f21 s01f22 s01f23 | TV4 | TV5 | TV1 | 61 |
-| L5 | s01f24 s01f25 s01f26 s01f27 s01f28 s01f29 | TV5 | TV1 | TV2 | 34 |
+| L5 | s01f24 s01f25 s01f26 s01f27 s01f28 s01f29 | TV5 | TV1 | TV2 | 48 |
 
 - best_config.json dùng chung: <tên/nguồn>
 
