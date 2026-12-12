@@ -29,7 +29,7 @@ Dùng mã vai trong mọi tệp (lịch, nhật ký, báo cáo).
 | L4 | s01f18 s01f19 s01f20 s01f21 s01f22 s01f23 | TV4 | TV5 | TV1 | 61 |
 | L5 | s01f24 s01f25 s01f26 s01f27 s01f28 s01f29 | TV5 | TV1 | TV2 | 48 |
 
-- best_config.json dùng chung: <tên/nguồn>
+- best_config.json dùng chung: score_thr 0.5, min_points 0 (PointPillars, Day 14)
 
 ## Vòng 2 · Lịch chuyền (từ schedule_r2.csv)
 
@@ -53,7 +53,7 @@ Giữ tác giả và frame, đổi chỗ K1/K2.
 | Mã | Chỉ số (định nghĩa, đơn vị) | Vòng 1 | Mục tiêu vòng 2 | Vòng 2 |
 | --- | --- | --- | --- | --- |
 | TV1 | | | | |
-| TV2 | | | | |
+| TV2 | Lỗi người kiểm ghi cho bản T của L2, trên 10 hộp | 0.24 (2/84) | 0 | |
 | TV3 | | | | |
 | TV4 | | | | |
 | TV5 | | | | |
