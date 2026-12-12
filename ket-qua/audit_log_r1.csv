@@ -1,2 +1,14 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
 1,L3,s01f15,3759,Pedestrian,TV3,TV5,3,E5,nang,co,PL,R-N16-02: người đi bộ cách 22.9 m chưa có hộp ở r0/T/K1; K2 thêm hộp
+1,L1,s01f01,4519,Car,TV1,TV2,2,E3,chinh,co,PL,R-N16-05: h 1.49->1.75
+1,L1,s01f01,4534,Car,TV1,TV2,2,E7,chinh,co,PL,R-N16-06: doi tam 1.15 m
+1,L1,s01f00,4497,Car,TV1,TV3,3,E3,chinh,co,PL,R-N16-05: l 3.65->4.46
+1,L1,s01f00,4502,Car,TV1,TV3,3,E3,chinh,co,PL,R-N16-05: l 3.66->4.34
+1,L1,s01f03,4566,Car,TV1,TV3,3,E3,chinh,co,PL,R-N16-05: h 1.50->1.97
+1,L2,s01f06,4205,Cyclist,TV2,TV3,2,E6,chinh,co,PL,R-N16-02/06: xoa hop Cyclist
+1,L2,s01f07,4282,Car,TV2,TV4,3,E3,chinh,co,T,"R-N16-05: l 3.08->4.50, w 1.50->2.12, h 1.00->1.95"
+1,L2,s01f07,4282,Car,TV2,TV4,3,E7,chinh,co,T,R-N16-06: doi tam 0.59 m
+1,L3,s01f14,3758,Pedestrian,TV3,TV4,2,E5,nang,co,PL,R-N16-02: them Pedestrian cach 15.8 m
+1,L5,s01f24,6244,Cyclist,TV5,TV2,3,E7,chinh,co,PL,R-N16-06: doi tam 0.80 m
+1,L5,s01f27,6303,Car,TV5,TV2,3,E5,nang,co,K1,R-N16-02: them Car cach 22.3 m
+1,L5,s01f28,6315,Car,TV5,TV2,3,E5,chinh,co,K1,R-N16-02: them Car cach 33.7 m
