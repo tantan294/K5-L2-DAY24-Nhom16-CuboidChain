@@ -26,4 +26,4 @@ Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở v
 - TV2:
 - TV3:
 - TV4:
-- TV5:
+- TV5: Làm tác giả L5 vòng 1 (r1_L5_T: xoay lại hướng xe s01f25, chỉnh tâm và kích thước 3 xe ở s01f24, s01f27), K1 của L4, K2 của L3 (thêm Pedestrian s01f15, E5). Vòng 2: mở và xử lý từng cờ `checks.py` trên bản T của L5 trước khi chuyền.

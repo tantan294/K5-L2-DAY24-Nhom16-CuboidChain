@@ -56,4 +56,4 @@ Giữ tác giả và frame, đổi chỗ K1/K2.
 | TV2 | Lỗi người kiểm ghi cho bản T của L2, trên 10 hộp | 0.24 (2/84) | 0 | |
 | TV3 | | | | |
 | TV4 | | | | |
-| TV5 | | | | |
+| TV5 | Số hộp còn cờ `checks.py` trong bản T của L5 khi chuyền, trên 10 hộp | 0.95 (10/105) | 0.48 | |
