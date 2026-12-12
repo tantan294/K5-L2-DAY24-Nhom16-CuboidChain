@@ -45,14 +45,14 @@ Giữ tác giả và frame, đổi chỗ K1/K2.
 
 ## Thay đổi trong buổi
 
-- Đơn đổi yêu cầu của coach (phút 145): <A/B>
-- Đề xuất đã duyệt áp vào guideline v1: <ĐX-..>
+- Đơn đổi yêu cầu của coach (phút 145): Đơn A (phạm vi ≤ 30 m; sai số kích thước ±5% với Car/Truck/Bus và ±10% với Pedestrian/Cyclist)
+- Đề xuất đã duyệt áp vào guideline v1: ĐX-01 (R-N16-05), ĐX-02 (R-N16-06), ĐX-03 (R-N16-02), ĐX-04 (Đơn A · R-N16-07)
 
 ## Chỉ số cá nhân chốt trước vòng 2
 
 | Mã | Chỉ số (định nghĩa, đơn vị) | Vòng 1 | Mục tiêu vòng 2 | Vòng 2 |
 | --- | --- | --- | --- | --- |
-| TV1 | | | | |
+| TV1 | Số hộp xóa nhầm khi làm K1 (K2 phải thêm lại, nguồn K1) | 2 (L5) | 0 | |
 | TV2 | Lỗi người kiểm ghi cho bản T của L2, trên 10 hộp | 0.24 (2/84) | 0 | |
 | TV3 | | | | |
 | TV4 | | | | |

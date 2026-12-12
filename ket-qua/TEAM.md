@@ -22,7 +22,7 @@ Dùng mã vai. T là tác giả, K1 và K2 là hai người kiểm khác nhau.
 
 Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2:
 
-- TV1:
+- TV1: Đã hoàn thiện `guideline_v0.md`, `cr_form.csv` (`ĐX-01`–`ĐX-04`), `guideline_v1.md`, gán nhãn L1 vòng 1 (122 hộp), kiểm K1 L5 và K2 L4. Thay đổi vòng 2: đối chiếu camera và đếm điểm cao hơn mặt đường 0,3 m trước khi xóa bất kỳ hộp nào (mục tiêu số hộp xóa nhầm khi K1 giảm từ 2 → 0) và kiểm kích thước/tâm theo Đơn A (`≤ 30 m`, `±5%`/`±10%`).
 - TV2:
 - TV3:
 - TV4:
